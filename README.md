@@ -9,7 +9,7 @@ Configure VLAN segmentation, 802.1Q trunking, and ROAS routing using Cisco netwo
 - End Devices
 
 ## Network Topology
-[Insert topology diagram]
+<img width="800" height="450" alt="VLAN Topology" src="https://github.com/user-attachments/assets/70e96135-2222-4331-ae18-f60b05f9242d" />
 
 ## Configuration
 
