@@ -3,7 +3,7 @@
 ## Objective
 Configure VLAN segmentation, 802.1Q trunking, and ROAS routing using Cisco networking equipment.
 
-[Video Demonstration]()
+[Video Demonstration](https://youtu.be/ZvQJ4XB_xw0)
 ## Equipment
 - Cisco Catalyst 2960 switch
 - Cisco 2911 series router
